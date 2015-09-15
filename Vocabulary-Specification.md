@@ -2,7 +2,7 @@
 
 #### Definition
 
-**get** _string_ : _record_
+**get** string :: record
 
 Get data from an internet resource. The argument is a string containing a URL. The result is a record representing the response. The purpose of this function is to pass the URLs of JSON objects to the 'data' function.
 
