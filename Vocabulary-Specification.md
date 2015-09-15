@@ -40,7 +40,7 @@ Takes in a string specifying a JSON object, a record of the form {goal: num, val
 `data 2037`
 > ERROR _Invalid parameters._
 
-`data [{goal: 100, "value": 50}, {goal: 200, value: 30}]`
+`data [{goal: 100, value: 50}, {goal: 200, value: 30}]`
 > `{ "goal": [100, 200], "value": [50, 30], "progress": [50, 15], ... }`
 
 #### Errors
@@ -139,17 +139,145 @@ Takes in a positive number and sets the width of the graph specified. The thickn
 
 ---
 
-Inner-radius - Takes in a positive number less than the previously specified graph size, and specifies the radius of the innermost graph in radial graphs. This sets the thickness based on the number of graphs to satisfy the desired value.
+# inner-radius
 
-Gap - Takes in a positive number and specifies the distance between graphs in both bar and radial graphs. In bar graphs, this defaults to a five pixel buffer. In radial graphs, this defaults to the thickness of the graph.
+**inner-radius** number object -> object
 
-Dividers - Takes in a positive number and displays the graph with the specified number of dividers.
+#### Definition
 
-Divider-width - Takes in a positive number and sets the width of the space between dividers accordingly. This fails if the space is too wide for the dividers themselves to fit.
+Takes in a positive number less than the previously specified graph size, and specifies the radius of the innermost graph in radial graphs. This sets the thickness based on the number of graphs to satisfy the desired value.
 
-Arc - Takes in a positive number less than 360 and sets the fraction of the specified radial graph, in degrees, to display.
+#### Examples
 
-Rotate - Takes in a number in degrees and rotates the specified graph by the same amount.
+`inner-radius 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`
+> [graffiticode example](http://www.graffiticode.com/item?id=14081)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+---
+
+# gap
+
+**gap** number object -> object
+
+#### Definition
+
+Takes in a positive number and specifies the distance between graphs in both bar and radial graphs. In bar graphs, this defaults to a five pixel buffer. In radial graphs, this defaults to the thickness of the graph.
+
+#### Examples
+
+`gap 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`
+> [graffiticode example](http://www.graffiticode.com/item?id=14089)
+
+`gap 25 inner-radius 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`
+> [graffiticode example](http://www.graffiticode.com/item?id=14099)
+
+'gap 20 bar data [{goal: 100, value: 50}, {goal: 200, value: 30}]'
+> [graffiticode example](http://www.graffiticode.com/item?id=14108)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+---
+
+# dividers
+
+**dividers** number object -> object
+
+#### Definition
+
+Takes in a positive number and displays the graph with the specified number of dividers. The last divider is transparent based on the progress remaining.
+
+#### Examples
+
+`dividers 12 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14112)
+
+`dividers 12 bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14115)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+---
+
+# divider-width
+
+**divider-width** number object -> object
+
+#### Definition
+
+Takes in a positive number and sets the width of the space between dividers accordingly. This fails if the space is too wide for the dividers themselves to fit.
+
+#### Examples
+
+`divider-width 10 dividers 12 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14117)
+
+`divider-width 25 dividers 12 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14119)
+
+`divider-width 30 dividers 12 radial data {goal: 100, value: 50}`
+> ERROR _Dividers too large to fit._
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+3. _Dividers too large to fit._
+
+---
+
+# arc
+
+**arc** number object -> object
+
+#### Definition
+
+Takes in a positive number less than 360 and sets the fraction of the specified radial graph, in degrees, to display.
+
+#### Examples
+
+`arc 180 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14124)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+3. _Argument must be between 0 and 360._
+
+---
+
+# rotate
+
+**rotate** number object -> object
+
+#### Definition
+
+Takes in a number in degrees and rotates the specified graph by the same amount. Unlike arc, this supports any number.
+
+#### Examples
+
+`rotate 90 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14126)
+
+`rotate 90 bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14127)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a number._
+
+---
 
 Animate - Takes in a positive number and sets the specified graph to fill itself in - that is, increase in value to the specified amount - during the given number of seconds. This defaults to zero, resulting in no animation occurring.
 
