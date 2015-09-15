@@ -279,15 +279,115 @@ Takes in a number in degrees and rotates the specified graph by the same amount.
 
 ---
 
-Animate - Takes in a positive number and sets the specified graph to fill itself in - that is, increase in value to the specified amount - during the given number of seconds. This defaults to zero, resulting in no animation occurring.
+# animate
 
-Secondary-bar - Sets the specified radial graph to create a secondary, inner bar that displays the remainder of the value given, provided it is over 100%.
+**animate** number object -> object
 
-Rounding - Takes in a positive number and sets the specified bar graph to have edges rounded with the given radius.
+#### Definition
 
-Labels - Takes in a string and sets the specified graph to have labels numerically displaying progress. In the case of bar graphs, the string need only be set to "on". In radial graphs, the string can specify the position of the labels relative to the graph with strings such as "top left", "middle right", or "bottom center". Labels use the same number of decimal places as the initial values given in 'data', though this caps at 4 decimal places.
+Takes in a positive number and sets the specified graph to fill itself in - that is, increase in value to the specified amount - during the given number of seconds. This defaults to zero, resulting in no animation occurring.
 
-Fraction - Sets the specified, labelled graph to display progress in the form of the fraction of progress over goal rather than a percentage.
+#### Examples
+
+`animate 3 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14128)
+
+`animate 3 bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14129)
+
+`animate 3 dividers 12 bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14130)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+---
+
+# secondary-bar
+
+**secondary-bar** object -> object
+
+#### Definition
+
+Sets the specified radial graph to create a secondary, inner bar that displays the remainder of the value given, provided it is over 100%.
+
+#### Examples
+
+`secondary-bar radial data {goal: 100, value: 120}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14131)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# rounding
+
+**rounding** number object -> object
+
+#### Definition
+
+Takes in a positive number and sets the specified bar graph to have edges rounded with the given radius.
+
+#### Examples
+
+`rounding 5 bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14132)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+---
+
+# labels
+
+**labels** string object -> object
+
+#### Definition
+
+Takes in a string and sets the specified graph to have labels numerically displaying progress. In the case of bar graphs, the string need only be set to "on". In radial graphs, the string can specify the position of the labels relative to the graph with strings such as "top left", "middle right", or "bottom center". Labels use the same number of decimal places as the initial values given in 'data', though this caps at 4 decimal places.
+
+#### Examples
+
+`labels "on" bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14133)
+
+`labels "top right" radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14136)
+
+`labels "bottom middle" radial data {goal: 200, value: "33.33"}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14139)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Invalid label option. Please try a direction such as 'top left'._
+
+---
+
+# fraction
+
+**fraction** object -> object
+
+#### Definition
+
+Sets the specified, labelled graph to display progress in the form of the fraction of progress over goal rather than a percentage.
+
+#### Examples
+
+`fraction labels "on" bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14140)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
 
 Style - Takes in an object with CSS style parameters and formats the labels of the specified graph accordingly. Use at own risk.
 
