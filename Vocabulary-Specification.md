@@ -1,4 +1,24 @@
-Get - Takes in a string specifying a URL and parses the information of the URL. The purpose of this function is to pass the URLs of JSON objects to the 'data' function.
+# get
+
+#### Definition
+
+**get** _string_ : _record_
+
+Get the content of a resource. The argument is a string containing a URL. The result is a record representing the response. The purpose of this function is to pass the URLs of JSON objects to the 'data' function.
+
+#### Examples
+
+`get "my.url"`
+> `{ "name": "William", "location": "Boulder" }`
+
+`add "foo" "bar"`
+> ERROR _Invalid URL._
+
+#### Errors
+
+_Invalid URL._
+
+---
 
 Data - Takes in a string specifying a JSON object, an object of the form {goal: num, value: num}, or a list thereof to specify the initial numeric data. All functions, unless otherwise stated, take 'data' or another function that acts on 'data' as a parameter. As such, it should typically be at the end of the expression.
 
