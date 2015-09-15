@@ -1,10 +1,10 @@
 # get
 
-**get** string :: record
+**get** string -> string
 
 #### Definition
 
-Get data from an internet resource. The argument is a string containing a URL. The result is a record representing the response. The purpose of this function is to pass the URLs of JSON objects to the 'data' function.
+Get data from an internet resource. The argument is a string containing a URL. The result is a string that contains the information of the response. The purpose of this function is to pass the URLs of JSON objects to the 'data' function.
 
 #### Examples
 
@@ -17,18 +17,127 @@ Get data from an internet resource. The argument is a string containing a URL. T
 #### Errors
 
 1. _Invalid URL._
+2. _Argument is not a valid string._
 
 ---
 
-Data - Takes in a string specifying a JSON object, an object of the form {goal: num, value: num}, or a list thereof to specify the initial numeric data. All functions, unless otherwise stated, take 'data' or another function that acts on 'data' as a parameter. As such, it should typically be at the end of the expression.
+# data
 
-Bar - Sets the type of the graph to display as a bar graph or group of bar graphs. This also sets defaults for the graph size and thickness, if they have not been set already.
+**data** string | record | list[record] -> object
 
-Radial - Sets the type of the graph to display as a radial graph or group of concentric radial graphs. This also sets defaults for the graph size and thickness, if they have not been set already.
+#### Definition
 
-Size - Takes in a positive number and sets the size of the graph specified. For bar graphs, this sets the length of the graph. For radial graphs, the size of the graph specifies the radius of the outermost graph, with the concentric graphs inside of that area.
+Takes in a string specifying a JSON object, a record of the form {goal: num, value: num}, or a list thereof to specify the initial numeric data. All functions, unless otherwise stated, take 'data' or another function that acts on 'data' as a parameter. As such, it should typically be at the end of the expression.
 
-Thickness - Takes in a positive number and sets the width of the graph specified. The thickness of each bar is equal, and is determined by this value.
+#### Examples
+
+`data {goal: 100, value: 50}`
+> `{ "goal": [100], "value": [50], "progress": [50], ... }`
+
+`data {"goal": 100, "notvalue": 50}`
+> ERROR _Object missing parameters._
+
+`data 2037`
+> ERROR _Invalid parameters._
+
+`data [{goal: 100, "value": 50}, {goal: 200, value: 30}]`
+> `{ "goal": [100, 200], "value": [50, 30], "progress": [50, 15], ... }`
+
+#### Errors
+
+1. _Object missing parameters._
+2. _Invalid parameters._
+3. _Object at index %i missing parameters._
+4. _Object at index %i improperly formatted._
+
+---
+
+# bar
+
+**bar** object -> object
+
+#### Definition
+
+Sets the type of the graph to display as a bar graph or group of bar graphs. This also sets defaults for the graph size and thickness, if they have not been set already.
+
+#### Examples
+
+`bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14049)
+
+`bar {goal: 100}`
+> ERROR _Argument Data invalid._
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# radial
+
+**radial** object -> object
+
+#### Definition
+
+Sets the type of the graph to display as a radial graph or group of concentric radial graphs. This also sets defaults for the graph size and thickness, if they have not been set already.
+
+#### Examples
+
+`radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14051)
+
+#### Errors
+
+1. _Argument Data invalid._
+
+---
+
+# size
+
+**size** number object -> object
+
+#### Definition
+
+Takes in a positive number and sets the size of the graph specified. For bar graphs, this sets the length of the graph. For radial graphs, the size of the graph specifies the radius of the outermost graph, with the concentric graphs inside of that area.
+
+#### Examples
+
+`size 100 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14053)
+
+`size "-30" radial data {goal: 100, value: 50}`
+> ERROR _Argument must be a positive number._
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+---
+
+# thickness
+
+**thickness** number object -> object
+
+#### Definition
+
+Takes in a positive number and sets the width of the graph specified. The thickness of each bar is equal, and is determined by this value.
+
+#### Examples
+
+`thickness 20 bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14054)
+
+`thickness 20 radial data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14056)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument must be a positive number._
+
+---
 
 Inner-radius - Takes in a positive number less than the previously specified graph size, and specifies the radius of the innermost graph in radial graphs. This sets the thickness based on the number of graphs to satisfy the desired value.
 
