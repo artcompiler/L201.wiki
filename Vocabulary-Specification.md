@@ -1,8 +1,8 @@
 # get
 
-#### Definition
-
 **get** string :: record
+
+#### Definition
 
 Get data from an internet resource. The argument is a string containing a URL. The result is a record representing the response. The purpose of this function is to pass the URLs of JSON objects to the 'data' function.
 
@@ -11,7 +11,7 @@ Get data from an internet resource. The argument is a string containing a URL. T
 `get "my.url"`
 > `{ "name": "William", "location": "Boulder" }`
 
-`add "foo" "bar"`
+`get "foo" "bar"`
 > ERROR _Invalid URL._
 
 #### Errors
