@@ -563,7 +563,7 @@ Takes in a positive number and sets the background bar opacity of the specified 
 
 # background
 
-**background** number object -> object
+**background** number -> null
 
 #### Definition
 
