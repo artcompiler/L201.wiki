@@ -83,8 +83,7 @@ Sets the type of the graph to display as a radial graph or group of concentric r
 
 #### Examples
 
-`radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14051)
+[`radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14051)
 
 #### Errors
 
@@ -102,8 +101,7 @@ Takes in a positive number and sets the size of the graph specified. For bar gra
 
 #### Examples
 
-`size 100 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14053)
+[`size 100 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14053)
 
 `size "-30" radial data {goal: 100, value: 50}`
 > ERROR _Argument must be a positive number._
@@ -125,11 +123,9 @@ Takes in a positive number and sets the width of the graph specified. The thickn
 
 #### Examples
 
-`thickness 20 bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14054)
+[`thickness 20 bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14054)
 
-`thickness 20 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14056)
+[`thickness 20 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14056)
 
 #### Errors
 
@@ -148,8 +144,7 @@ Takes in a positive number less than the previously specified graph size, and sp
 
 #### Examples
 
-`inner-radius 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`
-> [graffiticode example](http://www.graffiticode.com/item?id=14081)
+[`inner-radius 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`](http://www.graffiticode.com/item?id=14081)
 
 #### Errors
 
@@ -168,14 +163,11 @@ Takes in a positive number and specifies the distance between graphs in both bar
 
 #### Examples
 
-`gap 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`
-> [graffiticode example](http://www.graffiticode.com/item?id=14089)
+[`gap 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`](http://www.graffiticode.com/item?id=14089)
 
-`gap 25 inner-radius 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`
-> [graffiticode example](http://www.graffiticode.com/item?id=14099)
+[`gap 25 inner-radius 20 radial data [{goal: 100, value: 50}, {goal: 200, value: 30}]`](http://www.graffiticode.com/item?id=14099)
 
-'gap 20 bar data [{goal: 100, value: 50}, {goal: 200, value: 30}]'
-> [graffiticode example](http://www.graffiticode.com/item?id=14108)
+[`gap 20 bar data [{goal: 100, value: 50}, {goal: 200, value: 30}]`](http://www.graffiticode.com/item?id=14108)
 
 #### Errors
 
@@ -194,11 +186,9 @@ Takes in a positive number and displays the graph with the specified number of d
 
 #### Examples
 
-`dividers 12 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14112)
+[`dividers 12 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14112)
 
-`dividers 12 bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14115)
+[`dividers 12 bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14115)
 
 #### Errors
 
@@ -217,11 +207,9 @@ Takes in a positive number and sets the width of the space between dividers acco
 
 #### Examples
 
-`divider-width 10 dividers 12 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14117)
+[`divider-width 10 dividers 12 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14117)
 
-`divider-width 25 dividers 12 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14119)
+[`divider-width 25 dividers 12 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14119)
 
 `divider-width 30 dividers 12 radial data {goal: 100, value: 50}`
 > ERROR _Dividers too large to fit._
@@ -244,8 +232,7 @@ Takes in a positive number less than 360 and sets the fraction of the specified 
 
 #### Examples
 
-`arc 180 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14124)
+[`arc 180 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14124)
 
 #### Errors
 
@@ -265,11 +252,9 @@ Takes in a number in degrees and rotates the specified graph by the same amount.
 
 #### Examples
 
-`rotate 90 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14126)
+[`rotate 90 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14126)
 
-`rotate 90 bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14127)
+[`rotate 90 bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14127)
 
 #### Errors
 
@@ -288,14 +273,11 @@ Takes in a positive number and sets the specified graph to fill itself in - that
 
 #### Examples
 
-`animate 3 radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14128)
+[`animate 3 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14128)
 
-`animate 3 bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14129)
+[`animate 3 bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14129)
 
-`animate 3 dividers 12 bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14130)
+[`animate 3 dividers 12 bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14130)
 
 #### Errors
 
@@ -314,8 +296,7 @@ Sets the specified radial graph to create a secondary, inner bar that displays t
 
 #### Examples
 
-`secondary-bar radial data {goal: 100, value: 120}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14131)
+[`secondary-bar radial data {goal: 100, value: 120}`](http://www.graffiticode.com/item?id=14131)
 
 #### Errors
 
@@ -333,8 +314,7 @@ Takes in a positive number and sets the specified bar graph to have edges rounde
 
 #### Examples
 
-`rounding 5 bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14132)
+[`rounding 5 bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14132)
 
 #### Errors
 
@@ -353,14 +333,11 @@ Takes in a string and sets the specified graph to have labels numerically displa
 
 #### Examples
 
-`labels "on" bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14133)
+[`labels "on" bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14133)
 
-`labels "top right" radial data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14136)
+[`labels "top right" radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14136)
 
-`labels "bottom middle" radial data {goal: 200, value: "33.33"}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14139)
+[`labels "bottom middle" radial data {goal: 200, value: "33.33"}`](http://www.graffiticode.com/item?id=14139)
 
 #### Errors
 
@@ -379,8 +356,7 @@ Sets the specified, labelled graph to display progress in the form of the fracti
 
 #### Examples
 
-`fraction labels "on" bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14140)
+[`fraction labels "on" bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14140)
 
 #### Errors
 
@@ -398,8 +374,7 @@ Takes in an object with CSS style parameters and formats the labels of the speci
 
 #### Examples
 
-`style {font-family: 'trebuchet ms', fill: '#0f0'} labels "on" bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14146)
+[`style {font-family: 'trebuchet ms', fill: '#0f0'} labels "on" bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14146)
 
 #### Errors
 
@@ -476,14 +451,11 @@ Takes in a list of colors and sets the bar color of the specified graph. In the 
 
 #### Examples
 
-`fill [rgb 255 0 0] bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14148)
+[`fill [rgb 255 0 0] bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14148)
 
-`fill [rgba 255 0 0 50] bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14149)
+[`fill [rgba 255 0 0 50] bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14149)
 
-`fill brewer 4 "green" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
-> [graffiticode example](http://www.graffiticode.com/item?id=14153)
+[`fill brewer 4 "green" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`](http://www.graffiticode.com/item?id=14153)
 
 #### Errors
 
@@ -503,14 +475,11 @@ Takes in a color or list of colors and sets the background bar color of the spec
 
 #### Examples
 
-`bar-background [rgb 255 0 0] bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14154)
+[`bar-background [rgb 255 0 0] bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14154)
 
-`bar-background [rgba 255 0 0 50] bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14155)
+[`bar-background [rgba 255 0 0 50] bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14155)
 
-`bar-background brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
-> [graffiticode example](http://www.graffiticode.com/item?id=14156)
+[`bar-background brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`](http://www.graffiticode.com/item?id=14156)
 
 #### Errors
 
@@ -530,8 +499,7 @@ Takes in a positive number and sets the bar opacity of the specified graph. This
 
 #### Examples
 
-`opacity 50 fill brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
-> [graffiticode example](http://www.graffiticode.com/item?id=14157)
+[`opacity 50 fill brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`](http://www.graffiticode.com/item?id=14157)
 
 #### Errors
 
@@ -550,8 +518,7 @@ Takes in a positive number and sets the background bar opacity of the specified 
 
 #### Examples
 
-`backopacity 50 bar-background brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
-> [graffiticode example](http://www.graffiticode.com/item?id=14162)
+[`backopacity 50 bar-background brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`](http://www.graffiticode.com/item?id=14162)
 
 #### Errors
 
@@ -570,8 +537,7 @@ Takes in a positive number and sets the background bar opacity of the specified 
 
 #### Examples
 
-`background rgb 50 50 50`
-> [graffiticode example](http://www.graffiticode.com/item?id=14184)
+[`background rgb 50 50 50`](http://www.graffiticode.com/item?id=14184)
 
 #### Errors
 
