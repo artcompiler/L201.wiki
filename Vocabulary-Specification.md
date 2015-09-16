@@ -62,8 +62,7 @@ Sets the type of the graph to display as a bar graph or group of bar graphs. Thi
 
 #### Examples
 
-`bar data {goal: 100, value: 50}`
-> [graffiticode example](http://www.graffiticode.com/item?id=14049)
+[`bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14049)
 
 `bar {goal: 100}`
 > ERROR _Argument Data invalid._
