@@ -389,20 +389,192 @@ Sets the specified, labelled graph to display progress in the form of the fracti
 
 ---
 
-Style - Takes in an object with CSS style parameters and formats the labels of the specified graph accordingly. Use at own risk.
+# style
 
-rgb - Takes in three positive numbers below 255 and outputs a color to be used by the color specification functions. This does not require a specified graph, and is typically passed in as a parameter to the aforementioned functions.
+**style** record object -> object
 
-rbga - Takes in four positive numbers, the first three below 255, and outputs a color and opacity to be used by the color specification functions. This does not require a specified graph, and is typically passed in as a parameter to the aforementioned functions.
+#### Definition
 
-brewer - Takes in a positive number and a string specifying a brewer palette and outputs a list of colors to be used by the color specification functions. The terminology takes a color or set of colors, such as "yellow green" or "orange red". This does not require a specified graph, and is typically passed in as a parameter to the aforementioned functions.
+Takes in an object with CSS style parameters and formats the labels of the specified graph accordingly. Use at own risk.
 
-fill - Takes in a color or list of colors and sets the bar color of the specified graph. In the case of a group of graphs, the list of colors is used in order before looping back to the start if there are less colors than graphs.
+#### Examples
 
-bar-background - Takes in a color or list of colors and sets the background bar color of the specified graph. In the case of a group of graphs, the list of colors is used in order before looping back to the start if there are less colors than graphs.
+`style {font-family: 'trebuchet ms', fill: '#0f0'} labels "on" bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14146)
 
-opacity - Takes in a positive number and sets the bar opacity of the specified graph. This is used as the default opacity for all graphs that do not have a specified alpha on their colors.
+#### Errors
 
-backopacity - Takes in a positive number and sets the background bar opacity of the specified graph. This is used as the default opacity for all graphs that do not have a specified alpha on their background colors.
+1. _Argument Data invalid._
 
-background - Takes in a single color and sets the background to that color. This is separate from the declaration of the graph itself, unlike most other functions.
+---
+
+# rgb
+
+**rgb** number number number -> object
+
+#### Definition
+
+Takes in three positive numbers below 255 and outputs a color to be used by the color specification functions. This does not require a specified graph, and is typically passed in as a parameter to the aforementioned functions.
+
+#### Examples
+
+`rgb 255 0 0`
+> `{ "r": 255, "g": 0, "b": 0 }`
+
+#### Errors
+
+1. _Argument must be between 0 and 255._
+
+---
+
+# rgba
+
+**rgba** number number number number -> object
+
+#### Definition
+
+Takes in four positive numbers, the first three below 255, and outputs a color and opacity to be used by the color specification functions. This does not require a specified graph, and is typically passed in as a parameter to the aforementioned functions.
+
+#### Examples
+
+`rgb 255 0 0 50`
+> `{ "r": 255, "g": 0, "b": 0, "a": 0.5 }`
+
+#### Errors
+
+1. _Argument must be between 0 and 255._
+2. _Alpha must be a positive number._
+
+---
+
+# brewer
+
+**brewer** number string object -> list[string]
+
+#### Definition
+
+Takes in a positive number and a string specifying a brewer palette and outputs a list of colors to be used by the color specification functions. The terminology takes a color or set of colors, such as "yellow green" or "orange red". This does not require a specified graph, and is typically passed in as a parameter to the aforementioned functions.
+
+#### Examples
+
+`brewer 4 "green"`
+> `["#edf8e9","#bae4b3","#74c476","#238b45"]`
+
+#### Errors
+
+1. _Unrecognized color._
+2. _Invalid size parameter._
+
+---
+
+# fill
+
+**fill** list[object] | list[string] object -> object
+
+#### Definition
+
+Takes in a list of colors and sets the bar color of the specified graph. In the case of a group of graphs, the list of colors is used in order before looping back to the start if there are less colors than graphs.
+
+#### Examples
+
+`fill [rgb 255 0 0] bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14148)
+
+`fill [rgba 255 0 0 50] bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14149)
+
+`fill brewer 4 "green" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
+> [graffiticode example](http://www.graffiticode.com/item?id=14153)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Please provide an array or brewer color._
+3. _Index %i is not a valid hex string or rgb color._
+
+---
+
+# bar-background
+
+**bar_background** list[object] | list[string] object -> object
+
+#### Definition
+
+Takes in a color or list of colors and sets the background bar color of the specified graph. In the case of a group of graphs, the list of colors is used in order before looping back to the start if there are less colors than graphs.
+
+#### Examples
+
+`bar-background [rgb 255 0 0] bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14154)
+
+`bar-background [rgba 255 0 0 50] bar data {goal: 100, value: 50}`
+> [graffiticode example](http://www.graffiticode.com/item?id=14155)
+
+`bar-background brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
+> [graffiticode example](http://www.graffiticode.com/item?id=14156)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Please provide an array or brewer color._
+3. _Index %i is not a valid hex string or rgb color._
+
+---
+
+# opacity
+
+**opacity** number object -> object
+
+#### Definition
+
+Takes in a positive number and sets the bar opacity of the specified graph. This is used as the default opacity for all graphs that do not have a specified alpha on their colors.
+
+#### Examples
+
+`opacity 50 fill brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
+> [graffiticode example](http://www.graffiticode.com/item?id=14157)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Alpha must be a positive number._
+
+---
+
+# backopacity
+
+**backopacity** number object -> object
+
+#### Definition
+
+Takes in a positive number and sets the background bar opacity of the specified graph. This is used as the default opacity for all graphs that do not have a specified alpha on their background colors.
+
+#### Examples
+
+`backopacity 50 bar-background brewer 4 "red" bar data [{goal: 100, value: 50}, {goal: 200, value: 30}, {goal: 200, value: "33.33"}, {goal: 100, value: 79}]`
+> [graffiticode example](http://www.graffiticode.com/item?id=14162)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Alpha must be a positive number._
+
+---
+
+# background
+
+**background** number object -> object
+
+#### Definition
+
+Takes in a positive number and sets the background bar opacity of the specified graph. This is used as the default opacity for all graphs that do not have a specified alpha on their background colors.
+
+#### Examples
+
+`background rgb 50 50 50`
+> [graffiticode example](http://www.graffiticode.com/item?id=14184)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument is not a valid color._
