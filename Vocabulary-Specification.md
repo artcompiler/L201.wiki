@@ -382,22 +382,40 @@ Takes in an object with CSS style parameters and formats the labels of the speci
 
 ---
 
-# rgb
+# style
 
-**rgb** number number number -> object
+**style** record object -> object
 
 #### Definition
 
-Takes in three positive numbers below 255 and outputs a color to be used by the color specification functions. This does not require a specified graph, and is typically passed in as a parameter to the aforementioned functions.
+Takes in an object with CSS style parameters and formats the labels of the specified graph accordingly. Use at own risk.
 
 #### Examples
 
-`rgb 255 0 0`
-> `{ "r": 255, "g": 0, "b": 0 }`
+[`style {font-family: 'trebuchet ms', fill: '#0f0'} labels "on" bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14146)
 
 #### Errors
 
-1. _Argument must be between 0 and 255._
+1. _Argument Data invalid._
+
+---
+
+# text
+
+**text** string object -> object
+
+#### Definition
+
+Takes in a string and uses it for the labels in the specified graph. This function allows %percent, %fraction, %goal, and %value to be replaced with animation-friendly values within the string.
+
+#### Examples
+
+[`bar text "Goal is %goal, current is %value." animate 1 labels "bottom" data {goal: 100, value: 85}`](http://www.graffiticode.com/item?id=14316)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Argument is not a string._
 
 ---
 
@@ -433,6 +451,38 @@ Takes in a positive number and a string specifying a brewer palette and outputs 
 
 `brewer 4 "green"`
 > `["#edf8e9","#bae4b3","#74c476","#238b45"]`
+
+### Brewer Color Options
+* yellow green
+* yellow green blue
+* green blue
+* blue green
+* purple blue green
+* purple blue
+* blue purple
+* red purple
+* purple red
+* orange red
+* yellow orange red
+* yellow orange brown
+* purple
+* blue
+* green
+* orange
+* red
+* grey
+* purple orange
+* brown bluegreen
+* purple green
+* pink yellowgreen
+* red blue
+* red grey
+* red yellow blue
+* red yellow green
+* spectral
+* dark
+* pastel
+* accent
 
 #### Errors
 
