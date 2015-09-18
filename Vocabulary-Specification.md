@@ -329,7 +329,7 @@ Takes in a positive number and sets the specified bar graph to have edges rounde
 
 #### Definition
 
-Takes in a string and sets the specified graph to have labels numerically displaying progress. In the case of bar graphs, the string need only be set to "on". In radial graphs, the string can specify the position of the labels relative to the graph with strings such as "top left", "middle right", or "bottom center". Labels use the same number of decimal places as the initial values given in 'data', though this caps at 4 decimal places.
+Takes in a string and sets the specified graph to have labels numerically displaying progress. In the case of bar graphs, the string need only be set to "on". In radial graphs, the string can specify the position of the labels relative to the graph with strings such as "top left", "middle right", or "bottom center". Labels use the same number of decimal places as the initial values given in 'data', though this caps at 4 decimal places. If the string parameter starts with 'key', the label also has a color key for the fill colors of the graphs.
 
 #### Examples
 
