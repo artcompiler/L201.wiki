@@ -419,6 +419,27 @@ Takes in a string and uses it for the labels in the specified graph. This functi
 
 ---
 
+# image
+
+**image** string number number string object -> object
+
+#### Definition
+
+Takes in a string specifying position (see label), a height, a width, and a url for an image, which is placed on the graph at the desired position.
+
+#### Examples
+
+[`image "center" 60 60 "http://artcompiler.com/logo.png" radial data {goal: 100, value: 85}`](http://www.graffiticode.com/item?id=14755)
+
+#### Errors
+
+1. _Argument Data invalid._
+2. _Invalid URL._
+3. _Argument must be a positive number._
+4. _Invalid position option. Please try a direction such as 'top left'._
+
+---
+
 # rgba
 
 **rgba** number number number number -> object
