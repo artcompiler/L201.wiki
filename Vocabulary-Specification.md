@@ -402,11 +402,11 @@ Takes in an object with CSS style parameters and formats the labels of the speci
 
 # text
 
-**text** string object -> object
+**text** string | list[string] object -> object
 
 #### Definition
 
-Takes in a string and uses it for the labels in the specified graph. This function allows %percent, %fraction, %goal, and %value to be replaced with animation-friendly values within the string.
+Takes in a string or list thereof and uses it for the labels in the specified graph. This function allows %percent, %fraction, %goal, and %value to be replaced with animation-friendly values within the string. The list must be at least as long as the number of values in the data.
 
 #### Examples
 
@@ -415,7 +415,9 @@ Takes in a string and uses it for the labels in the specified graph. This functi
 #### Errors
 
 1. _Argument Data invalid._
-2. _Argument is not a string._
+2. _Argument array is too small for the data._
+3. _Argument is not a string or array thereof._
+4. _Index %i is not a string._
 
 ---
 
