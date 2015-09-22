@@ -452,7 +452,7 @@ Takes in four positive numbers, the first three below 255, and outputs a color a
 
 #### Examples
 
-`rgb 255 0 0 50`
+`rgba 255 0 0 50`
 > `{ "r": 255, "g": 0, "b": 0, "a": 0.5 }`
 
 #### Errors
