@@ -454,6 +454,7 @@ Takes in a string and sets the specified graph to have labels numerically displa
 #### Tests
 
 - [ ] Test all label positions
+- [ ] Test with invalid label position
 
 ---
 
@@ -634,6 +635,7 @@ Takes in a positive number and a string specifying a brewer palette and outputs 
 #### Tests
 
 - [ ] Test all options
+- [ ] Test with invalid keyword
 - [ ] brewer 0
 - [ ] brewer 5
 - [ ] brewer 20
