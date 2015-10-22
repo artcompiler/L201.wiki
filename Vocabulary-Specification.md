@@ -378,11 +378,11 @@ Takes in a positive number and sets the specified graph to fill itself in - that
 
 #### Tests
 
-- [ ] Test range of lengths
+- [x] Test range of lengths
 - [x] animate 3
 - [x] animate "-30"
 - [x] animate 0
-- [ ] animate 1000
+- [x] animate 1000
 
 ---
 
@@ -547,10 +547,10 @@ Takes in a string specifying position (see label), a height, a width, and a url 
 
 #### Tests
 
-- [ ] Test valid URL
+- [x] Test valid URL
 - [ ] Test invalid URL
-- [ ] Test all position options
-- [ ] Test range of sizes
+- [x] Test all position options
+- [x] Test range of sizes
 
 ---
 
