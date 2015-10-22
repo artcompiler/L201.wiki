@@ -57,10 +57,11 @@ Takes in a string specifying a JSON object, a record of the form {goal: num, val
 
 #### Tests
 
-- [ ] Test with goal and value
+- [x] Test with goal and value
 - [ ] Test with only goal
 - [ ] Test with only value
 - [ ] Test with neither
+- [ ] Test with non-number goal/value
 - [ ] Test the above with first index of array
 - [ ] Test the above with multiple indices with the others correct
 - [ ] Test with above with multiple indices incorrect
@@ -88,8 +89,8 @@ Sets the type of the graph to display as a bar graph or group of bar graphs. Thi
 
 #### Tests
 
-- [ ] Test with valid goal and value
-- [ ] Test with invalid goal and value
+- [x] Test with valid goal and value
+- [x] Test with invalid goal and value
 
 ---
 
@@ -111,8 +112,8 @@ Sets the type of the graph to display as a radial graph or group of concentric r
 
 #### Tests
 
-- [ ] Test with valid goal and value
-- [ ] Test with invalid goal and value
+- [x] Test with valid goal and value
+- [x] Test with invalid goal and value
 
 ---
 
@@ -138,11 +139,11 @@ Takes in a positive number and sets the size of the graph specified. For bar gra
 
 #### Tests
 
-- [ ] Test range of sizes
-- [ ] size 100
-- [ ] size "-30"
-- [ ] size 1000
-- [ ] size 0
+- [x] Test range of sizes
+- [x] size 100
+- [x] size "-30"
+- [x] size 1000
+- [x] size 0
 
 ---
 
@@ -167,11 +168,11 @@ Takes in a positive number and sets the width of the graph specified. The thickn
 
 #### Tests
 
-- [ ] Test range of thicknesses
-- [ ] thickness 10
-- [ ] thickness "-30"
-- [ ] thickness 1000
-- [ ] thickness 0
+- [x] Test range of thicknesses
+- [x] thickness 10
+- [x] thickness "-30"
+- [x] thickness 1000
+- [x] thickness 0
 
 ---
 
@@ -191,14 +192,15 @@ Takes in a positive number less than the previously specified graph size, and sp
 
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
+3. _Inner radius must be less than outer._
 
 #### Tests
 
-- [ ] Test range of inner-radii
-- [ ] inner-radius 10
-- [ ] inner-radius "-30"
-- [ ] inner-radius 1000
-- [ ] inner-radius 0
+- [x] Test range of inner-radii
+- [x] inner-radius 10
+- [x] inner-radius "-30"
+- [x] inner-radius 1000
+- [x] inner-radius 0
 
 ---
 
