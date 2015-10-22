@@ -785,4 +785,3 @@ Takes in a positive number and sets the background bar opacity of the specified 
 
 - [ ] fill with correct rgb color
 - [ ] fill with correct rgba color
-- [ ] fill with correct brewer color
