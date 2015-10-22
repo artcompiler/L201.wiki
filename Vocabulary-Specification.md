@@ -19,6 +19,11 @@ Get data from an internet resource. The argument is a string containing a URL. T
 1. _Invalid URL._
 2. _Argument is not a valid string._
 
+#### Tests
+
+- [ ] Test valid URL
+- [ ] Test invalid URL
+
 ---
 
 # data
@@ -50,6 +55,16 @@ Takes in a string specifying a JSON object, a record of the form {goal: num, val
 3. _Object at index %i missing parameters._
 4. _Object at index %i improperly formatted._
 
+#### Tests
+
+- [ ] Test with goal and value
+- [ ] Test with only goal
+- [ ] Test with only value
+- [ ] Test with neither
+- [ ] Test the above with first index of array
+- [ ] Test the above with multiple indices with the others correct
+- [ ] Test with above with multiple indices incorrect
+
 ---
 
 # bar
@@ -71,6 +86,11 @@ Sets the type of the graph to display as a bar graph or group of bar graphs. Thi
 
 1. _Argument Data invalid._
 
+#### Tests
+
+- [ ] Test with valid goal and value
+- [ ] Test with invalid goal and value
+
 ---
 
 # radial
@@ -88,6 +108,11 @@ Sets the type of the graph to display as a radial graph or group of concentric r
 #### Errors
 
 1. _Argument Data invalid._
+
+#### Tests
+
+- [ ] Test with valid goal and value
+- [ ] Test with invalid goal and value
 
 ---
 
@@ -111,6 +136,14 @@ Takes in a positive number and sets the size of the graph specified. For bar gra
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
 
+#### Tests
+
+- [ ] Test range of sizes
+- [ ] size 100
+- [ ] size "-30"
+- [ ] size 1000
+- [ ] size 0
+
 ---
 
 # thickness
@@ -132,6 +165,14 @@ Takes in a positive number and sets the width of the graph specified. The thickn
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
 
+#### Tests
+
+- [ ] Test range of thicknesses
+- [ ] thickness 10
+- [ ] thickness "-30"
+- [ ] thickness 1000
+- [ ] thickness 0
+
 ---
 
 # inner-radius
@@ -150,6 +191,14 @@ Takes in a positive number less than the previously specified graph size, and sp
 
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
+
+#### Tests
+
+- [ ] Test range of inner-radii
+- [ ] inner-radius 10
+- [ ] inner-radius "-30"
+- [ ] inner-radius 1000
+- [ ] inner-radius 0
 
 ---
 
@@ -174,6 +223,14 @@ Takes in a positive number and specifies the distance between graphs in both bar
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
 
+#### Tests
+
+- [ ] Test range of gaps
+- [ ] gap 10
+- [ ] gap "-30"
+- [ ] gap 1000
+- [ ] gap 0
+
 ---
 
 # dividers
@@ -194,6 +251,14 @@ Takes in a positive number and displays the graph with the specified number of d
 
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
+
+#### Tests
+
+- [ ] Test range of dividers
+- [ ] dividers 10
+- [ ] dividers "-30"
+- [ ] dividers 1000
+- [ ] dividers 0
 
 ---
 
@@ -220,6 +285,14 @@ Takes in a positive number and sets the width of the space between dividers acco
 2. _Argument must be a positive number._
 3. _Dividers too large to fit._
 
+#### Tests
+
+- [ ] Test range of divider-widths
+- [ ] divider-width 10
+- [ ] divider-width "-30"
+- [ ] divider-width 1000
+- [ ] divider-width 0
+
 ---
 
 # arc
@@ -239,6 +312,14 @@ Takes in a positive number less than 360 and sets the fraction of the specified 
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
 3. _Argument must be between 0 and 360._
+
+#### Tests
+
+- [ ] Test range of arcs
+- [ ] arc 30
+- [ ] arc "-30"
+- [ ] arc 370
+- [ ] arc 0
 
 ---
 
@@ -260,6 +341,15 @@ Takes in a number in degrees and rotates the specified graph by the same amount.
 
 1. _Argument Data invalid._
 2. _Argument must be a number._
+
+#### Tests
+
+- [ ] Test range of rotations
+- [ ] rotate 30
+- [ ] rotate "-30"
+- [ ] rotate 370
+- [ ] rotate 0
+- [ ] rotate 1000
 
 ---
 
@@ -283,6 +373,14 @@ Takes in a positive number and sets the specified graph to fill itself in - that
 
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
+
+#### Tests
+
+- [ ] Test range of lengths
+- [ ] animate 3
+- [ ] animate "-30"
+- [ ] animate 0
+- [ ] animate 1000
 
 ---
 
@@ -321,6 +419,15 @@ Takes in a positive number and sets the specified bar graph to have edges rounde
 1. _Argument Data invalid._
 2. _Argument must be a positive number._
 
+#### Tests
+
+- [ ] Test range of roundings
+- [ ] rounding 0
+- [ ] rounding 3
+- [ ] rounding "-3"
+- [ ] rounding 30
+- [ ] rounding 100
+
 ---
 
 # labels
@@ -344,6 +451,10 @@ Takes in a string and sets the specified graph to have labels numerically displa
 1. _Argument Data invalid._
 2. _Invalid label option. Please try a direction such as 'top left'._
 
+#### Tests
+
+- [ ] Test all label positions
+
 ---
 
 # fraction
@@ -357,24 +468,6 @@ Sets the specified, labelled graph to display progress in the form of the fracti
 #### Examples
 
 [`fraction labels "on" bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14140)
-
-#### Errors
-
-1. _Argument Data invalid._
-
----
-
-# style
-
-**style** record object -> object
-
-#### Definition
-
-Takes in an object with CSS style parameters and formats the labels of the specified graph accordingly. Use at own risk.
-
-#### Examples
-
-[`style {font-family: 'trebuchet ms', fill: '#0f0'} labels "on" bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14146)
 
 #### Errors
 
@@ -419,6 +512,15 @@ Takes in a string or list thereof and uses it for the labels in the specified gr
 3. _Argument is not a string or array thereof._
 4. _Index %i is not a string._
 
+#### Tests
+
+- [ ] Test all keywords
+- [ ] Test array of insufficient size
+- [ ] Test oversized array
+- [ ] Test non-string
+- [ ] Test with keyword at the end of string
+- [ ] Test with keyword at the beginning of string
+
 ---
 
 # image
@@ -440,6 +542,11 @@ Takes in a string specifying position (see label), a height, a width, and a url 
 3. _Argument must be a positive number._
 4. _Invalid position option. Please try a direction such as 'top left'._
 
+#### Tests
+
+- [ ] Test valid URL
+- [ ] Test invalid URL
+
 ---
 
 # rgba
@@ -459,6 +566,18 @@ Takes in four positive numbers, the first three below 255, and outputs a color a
 
 1. _Argument must be between 0 and 255._
 2. _Alpha must be a positive number._
+
+#### Tests
+
+- [ ] Test range of values
+- [ ] r/g/b 0
+- [ ] r/g/b 100
+- [ ] r/g/b 260
+- [ ] r/g/b "-100"
+- [ ] a 0
+- [ ] a 10
+- [ ] a 100
+- [ ] a "-10"
 
 ---
 
@@ -512,6 +631,13 @@ Takes in a positive number and a string specifying a brewer palette and outputs 
 1. _Unrecognized color._
 2. _Invalid size parameter._
 
+#### Tests
+
+- [ ] Test all options
+- [ ] brewer 0
+- [ ] brewer 5
+- [ ] brewer 20
+
 ---
 
 # fill
@@ -535,6 +661,17 @@ Takes in a list of colors and sets the bar color of the specified graph. In the 
 1. _Argument Data invalid._
 2. _Please provide an array or brewer color._
 3. _Index %i is not a valid hex string or rgb color._
+
+#### Tests
+
+- [ ] fill with correct rgb color
+- [ ] fill with correct rgba color
+- [ ] fill with correct brewer color
+- [ ] fill with correct rgb color array
+- [ ] fill with correct rgba color array
+- [ ] fill with correct mixed color array
+- [ ] fill with incorrect versions of the above
+- [ ] fill with mixed versions of the above
 
 ---
 
@@ -560,6 +697,17 @@ Takes in a color or list of colors and sets the background bar color of the spec
 2. _Please provide an array or brewer color._
 3. _Index %i is not a valid hex string or rgb color._
 
+#### Tests
+
+- [ ] fill with correct rgb color
+- [ ] fill with correct rgba color
+- [ ] fill with correct brewer color
+- [ ] fill with correct rgb color array
+- [ ] fill with correct rgba color array
+- [ ] fill with correct mixed color array
+- [ ] fill with incorrect versions of the above
+- [ ] fill with mixed versions of the above
+
 ---
 
 # opacity
@@ -578,6 +726,14 @@ Takes in a positive number and sets the bar opacity of the specified graph. This
 
 1. _Argument Data invalid._
 2. _Alpha must be a positive number._
+
+#### Tests
+
+- [ ] test range of opacities
+- [ ] opacity 0
+- [ ] opacity 10
+- [ ] opacity 100
+- [ ] opacity "-10"
 
 ---
 
@@ -598,6 +754,14 @@ Takes in a positive number and sets the background bar opacity of the specified 
 1. _Argument Data invalid._
 2. _Alpha must be a positive number._
 
+#### Tests
+
+- [ ] test range of opacities
+- [ ] backopacity 0
+- [ ] backopacity 10
+- [ ] backopacity 100
+- [ ] backopacity "-10"
+
 ---
 
 # background
@@ -616,3 +780,9 @@ Takes in a positive number and sets the background bar opacity of the specified 
 
 1. _Argument Data invalid._
 2. _Argument is not a valid color._
+
+#### Tests
+
+- [ ] fill with correct rgb color
+- [ ] fill with correct rgba color
+- [ ] fill with correct brewer color
