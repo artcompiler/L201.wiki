@@ -228,10 +228,10 @@ Takes in a positive number and specifies the distance between graphs in both bar
 #### Tests
 
 - [ ] Test range of gaps
-- [ ] gap 10
-- [ ] gap "-30"
+- [x] gap 10
+- [x] gap "-30"
 - [ ] gap 1000
-- [ ] gap 0
+- [x] gap 0
 
 ---
 
@@ -257,10 +257,10 @@ Takes in a positive number and displays the graph with the specified number of d
 #### Tests
 
 - [ ] Test range of dividers
-- [ ] dividers 10
-- [ ] dividers "-30"
+- [x] dividers 10
+- [x] dividers "-30"
 - [ ] dividers 1000
-- [ ] dividers 0
+- [x] dividers 0
 
 ---
 
@@ -289,11 +289,11 @@ Takes in a positive number and sets the width of the space between dividers acco
 
 #### Tests
 
-- [ ] Test range of divider-widths
-- [ ] divider-width 10
-- [ ] divider-width "-30"
-- [ ] divider-width 1000
-- [ ] divider-width 0
+- [x] Test range of divider-widths
+- [x] divider-width 10
+- [x] divider-width "-30"
+- [x] divider-width 1000
+- [x] divider-width 0
 
 ---
 
@@ -318,9 +318,9 @@ Takes in a positive number less than 360 and sets the fraction of the specified 
 #### Tests
 
 - [ ] Test range of arcs
-- [ ] arc 30
-- [ ] arc "-30"
-- [ ] arc 370
+- [x] arc 30
+- [x] arc "-30"
+- [x] arc 370
 - [ ] arc 0
 
 ---
@@ -346,12 +346,12 @@ Takes in a number in degrees and rotates the specified graph by the same amount.
 
 #### Tests
 
-- [ ] Test range of rotations
-- [ ] rotate 30
-- [ ] rotate "-30"
-- [ ] rotate 370
-- [ ] rotate 0
-- [ ] rotate 1000
+- [x] Test range of rotations
+- [x] rotate 30
+- [x] rotate "-30"
+- [x] rotate 370
+- [x] rotate 0
+- [x] rotate 1000
 
 ---
 
@@ -379,9 +379,9 @@ Takes in a positive number and sets the specified graph to fill itself in - that
 #### Tests
 
 - [ ] Test range of lengths
-- [ ] animate 3
-- [ ] animate "-30"
-- [ ] animate 0
+- [x] animate 3
+- [x] animate "-30"
+- [x] animate 0
 - [ ] animate 1000
 
 ---
@@ -423,12 +423,12 @@ Takes in a positive number and sets the specified bar graph to have edges rounde
 
 #### Tests
 
-- [ ] Test range of roundings
-- [ ] rounding 0
-- [ ] rounding 3
-- [ ] rounding "-3"
-- [ ] rounding 30
-- [ ] rounding 100
+- [x] Test range of roundings
+- [x] rounding 0
+- [x] rounding 3
+- [x] rounding "-3"
+- [x] rounding 30
+- [x] rounding 100
 
 ---
 
@@ -455,8 +455,8 @@ Takes in a string and sets the specified graph to have labels numerically displa
 
 #### Tests
 
-- [ ] Test all label positions
-- [ ] Test with invalid label position
+- [x] Test all label positions
+- [x] Test with invalid label position
 
 ---
 
@@ -517,12 +517,12 @@ Takes in a string or list thereof and uses it for the labels in the specified gr
 
 #### Tests
 
-- [ ] Test all keywords
-- [ ] Test array of insufficient size
-- [ ] Test oversized array
-- [ ] Test non-string
-- [ ] Test with keyword at the end of string
-- [ ] Test with keyword at the beginning of string
+- [x] Test all keywords
+- [x] Test array of insufficient size
+- [x] Test oversized array
+- [x] Test non-string
+- [x] Test with keyword at the end of string
+- [x] Test with keyword at the beginning of string
 
 ---
 
@@ -549,6 +549,8 @@ Takes in a string specifying position (see label), a height, a width, and a url 
 
 - [ ] Test valid URL
 - [ ] Test invalid URL
+- [ ] Test all position options
+- [ ] Test range of sizes
 
 ---
 
