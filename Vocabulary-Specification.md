@@ -574,15 +574,15 @@ Takes in four positive numbers, the first three below 255, and outputs a color a
 
 #### Tests
 
-- [ ] Test range of values
-- [ ] r/g/b 0
-- [ ] r/g/b 100
-- [ ] r/g/b 260
-- [ ] r/g/b "-100"
-- [ ] a 0
-- [ ] a 10
-- [ ] a 100
-- [ ] a "-10"
+- [x] Test range of values
+- [x] r/g/b 0
+- [x] r/g/b 100
+- [x] r/g/b 260
+- [x] r/g/b "-100"
+- [x] a 0
+- [x] a 10
+- [x] a 100
+- [x] a "-10"
 
 ---
 
@@ -638,11 +638,11 @@ Takes in a positive number and a string specifying a brewer palette and outputs 
 
 #### Tests
 
-- [ ] Test all options
-- [ ] Test with invalid keyword
-- [ ] brewer 0
-- [ ] brewer 5
-- [ ] brewer 20
+- [x] Test all options
+- [x] Test with invalid keyword
+- [x] brewer 0
+- [x] brewer 5
+- [x] brewer 20
 
 ---
 
@@ -670,14 +670,14 @@ Takes in a list of colors and sets the bar color of the specified graph. In the 
 
 #### Tests
 
-- [ ] fill with correct rgb color
-- [ ] fill with correct rgba color
-- [ ] fill with correct brewer color
-- [ ] fill with correct rgb color array
-- [ ] fill with correct rgba color array
-- [ ] fill with correct mixed color array
-- [ ] fill with incorrect versions of the above
-- [ ] fill with mixed versions of the above
+- [x] fill with correct rgb color
+- [x] fill with correct rgba color
+- [x] fill with correct brewer color
+- [x] fill with correct rgb color array
+- [x] fill with correct rgba color array
+- [x] fill with correct mixed color array
+- [x] fill with incorrect versions of the above
+- [x] fill with mixed versions of the above
 
 ---
 
@@ -705,14 +705,14 @@ Takes in a color or list of colors and sets the background bar color of the spec
 
 #### Tests
 
-- [ ] fill with correct rgb color
-- [ ] fill with correct rgba color
-- [ ] fill with correct brewer color
-- [ ] fill with correct rgb color array
-- [ ] fill with correct rgba color array
-- [ ] fill with correct mixed color array
-- [ ] fill with incorrect versions of the above
-- [ ] fill with mixed versions of the above
+- [x] fill with correct rgb color
+- [x] fill with correct rgba color
+- [x] fill with correct brewer color
+- [x] fill with correct rgb color array
+- [x] fill with correct rgba color array
+- [x] fill with correct mixed color array
+- [x] fill with incorrect versions of the above
+- [x] fill with mixed versions of the above
 
 ---
 
@@ -735,11 +735,11 @@ Takes in a positive number and sets the bar opacity of the specified graph. This
 
 #### Tests
 
-- [ ] test range of opacities
-- [ ] opacity 0
-- [ ] opacity 10
-- [ ] opacity 100
-- [ ] opacity "-10"
+- [x] test range of opacities
+- [x] opacity 0
+- [x] opacity 10
+- [x] opacity 100
+- [x] opacity "-10"
 
 ---
 
@@ -762,11 +762,11 @@ Takes in a positive number and sets the background bar opacity of the specified 
 
 #### Tests
 
-- [ ] test range of opacities
-- [ ] backopacity 0
-- [ ] backopacity 10
-- [ ] backopacity 100
-- [ ] backopacity "-10"
+- [x] test range of opacities
+- [x] backopacity 0
+- [x] backopacity 10
+- [x] backopacity 100
+- [x] backopacity "-10"
 
 ---
 
@@ -789,5 +789,6 @@ Takes in a positive number and sets the background bar opacity of the specified 
 
 #### Tests
 
-- [ ] fill with correct rgb color
-- [ ] fill with correct rgba color
+- [x] fill with correct rgb color
+- [x] fill with correct rgba color
+- [x] fill with invalid object
