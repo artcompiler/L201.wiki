@@ -58,13 +58,13 @@ Takes in a string specifying a JSON object, a record of the form {goal: num, val
 #### Tests
 
 - [x] Test with goal and value
-- [ ] Test with only goal
-- [ ] Test with only value
-- [ ] Test with neither
-- [ ] Test with non-number goal/value
-- [ ] Test the above with first index of array
-- [ ] Test the above with multiple indices with the others correct
-- [ ] Test with above with multiple indices incorrect
+- [x] Test with only goal
+- [x] Test with only value
+- [x] Test with neither
+- [x] Test with non-number goal/value
+- [x] Test the above with first index of array
+- [x] Test the above with multiple indices with the others correct
+- [x] Test with above with multiple indices incorrect
 
 ---
 
@@ -317,11 +317,11 @@ Takes in a positive number less than 360 and sets the fraction of the specified 
 
 #### Tests
 
-- [ ] Test range of arcs
+- [x] Test range of arcs
 - [x] arc 30
 - [x] arc "-30"
 - [x] arc 370
-- [ ] arc 0
+- [x] arc 0
 
 ---
 
