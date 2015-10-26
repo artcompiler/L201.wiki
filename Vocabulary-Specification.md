@@ -410,11 +410,13 @@ Sets the specified radial graph to create a secondary, inner bar that displays t
 
 #### Definition
 
-Takes in a positive number and sets the specified bar graph to have edges rounded with the given radius.
+Takes in a positive number and sets the specified graph to have edges rounded with the given radius.
 
 #### Examples
 
 [`rounding 5 bar data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=14132)
+
+[`rounding 5 thickness 10 radial data {goal: 100, value: 50}`](http://www.graffiticode.com/item?id=22590)
 
 #### Errors
 
