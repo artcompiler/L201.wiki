@@ -21,8 +21,8 @@ Get data from an internet resource. The argument is a string containing a URL. T
 
 #### Tests
 
-- [ ] Test valid URL
-- [ ] Test invalid URL
+- [x] Test valid URL
+- [x] Test invalid URL
 
 ---
 
